@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Navbar</title>
+    <link rel="stylesheet" href="navbar.css">
+
+</head>
+<body>
+<div class="navbar">
+  <!-- Left section -->
+  <div class="nav-left">
+    <a routerLink="/home">Home</a>
+    <a routerLink="/login">Login</a>
+    <a routerLink="/signin">Sign In</a>
+  </div>
+
+  <!-- Center Search bar -->
+  <div class="nav-center">
+    <input
+      type="text"
+      class="search-input"
+      placeholder="Search..."
+      (keyup.enter)="onSearch(searchValue.value)"
+      #searchValue
+    />
+    <button (click)="onSearch(searchValue.value)">Search</button>
+  </div>
+
+  <!-- Right section -->
+  <div class="nav-right">
+    <a routerLink="/profile" class="nav-profile">Profile</a>
+  </div>
+</div>
+
+
+</body>
+</html>

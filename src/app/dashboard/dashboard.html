@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Dashboard</title>
+  <link rel="stylesheet" href="dashboard.css">
+</head>
+<body>
+  <div class="container">
+    <!-- Header -->
+    <header class="header">
+      <div class="welcome">
+        <div class="avatar">MK</div>
+        <div>
+          <h1>Welcome, Mansha!</h1>
+          <p>Here's a quick look at your placement progress.</p>
+        </div>
+      </div>
+      <div class="actions">
+        <button class="btn">Export</button>
+        <button class="btn primary">+ New Application</button>
+      </div>
+    </header>
+
+    <section class="stats" aria-label="Quick stats">
+      <article class="stat" aria-live="polite">
+        <div class="label">Job Matches</div>
+        <div class="value">32</div>
+        <div class="trend">+5 since last week</div>
+      </article>
+      <article class="stat">
+        <div class="label">New Applications Submitted</div>
+        <div class="value">8</div>
+        <div class="trend">+2 this week</div>
+      </article>
+      <article class="stat">
+        <div class="label">Upcoming Interviews / Deadlines</div>
+        <div class="value">3</div>
+        <div class="trend">2 due in next 48h</div>
+      </article>
+      <article class="stat">
+        <div class="label">Shortlisted Jobs</div>
+        <div class="value">6</div>
+        <div class="trend">Holding steady</div>
+      </article>
+    </section>
+
+    <div class="grid">
+      <!-- Left column: Job Listings + Application Status -->
+      <div class="left">
+        <!-- Job Listings -->
+        <section class="panel" aria-label="Job listings">
+          <h2>Job Listings</h2>
+          <div class="content">
+            <table class="table" role="table">
+              <thead>
+                <tr>
+                  <th>Job Title</th>
+                  <th>Company</th>
+                  <th>Location</th>
+                  <th>Deadline / Posted</th>
+                  <th>Action</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>
+                    Software Engineer – Backend
+                    <div class="company">Entry • Full‑time</div>
+                  </td>
+                  <td>Acme Tech Pvt. Ltd.</td>
+                  <td><span class="tag">Bengaluru</span></td>
+                  <td>Deadline: 28 Aug 2025</td>
+                  <td>
+                    <div class="actions-row">
+                      <button class="btn small primary">Apply</button>
+                      <button class="btn small">View</button>
+                    </div>
+                  </td>
+                </tr>
+                <tr>
+                  <td>
+                    Frontend Developer (Angular)
+                    <div class="company">Internship • 6 months</div>
+                  </td>
+                  <td>PixelWorks</td>
+                  <td><span class="tag">Remote</span></td>
+                  <td>Posted: 24 Aug 2025</td>
+                  <td>
+                    <div class="actions-row">
+                      <button class="btn small primary">Apply</button>
+                      <button class="btn small">View</button>
+                    </div>
+                  </td>
+                </tr>
+                <tr>
+                  <td>
+                    Data Analyst – Graduate
+                    <div class="company">Entry • Full‑time</div>
+                  </td>
+                  <td>Insight Labs</td>
+                  <td><span class="tag">Hyderabad</span></td>
+                  <td>Deadline: 05 Sep 2025</td>
+                  <td>
+                    <div class="actions-row">
+                      <button class="btn small primary">Apply</button>
+                      <button class="btn small">View</button>
+                    </div>
+                  </td>
+                </tr>
+                <tr>
+                  <td>
+                    QA Engineer – Manual & Automation
+                    <div class="company">Fresher • Full‑time</div>
+                  </td>
+                  <td>BlueOrbit</td>
+                  <td><span class="tag">Pune</span></td>
+                  <td>Posted: 22 Aug 2025</td>
+                  <td>
+                    <div class="actions-row">
+                      <button class="btn small primary">Apply</button>
+                      <button class="btn small">View</button>
+                    </div>
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <!-- Application Status -->
+        <section class="panel" aria-label="Application statuses" style="margin-top:16px;">
+          <h2>Application Status</h2>
+          <div class="content">
+            <div class="statuses">
+              <div class="status-item">
+                <div>
+                  <strong>Backend Engineer</strong>
+                  <div class="company">Acme Tech • Applied on 20 Aug 2025</div>
+                </div>
+                <span class="badge applied">Applied</span>
+                <button class="btn small">View</button>
+              </div>
+              <div class="status-item">
+                <div>
+                  <strong>Frontend Developer (Angular)</strong>
+                  <div class="company">PixelWorks • Applied on 21 Aug 2025</div>
+                </div>
+                <span class="badge review">Under Review</span>
+                <button class="btn small">View</button>
+              </div>
+              <div class="status-item">
+                <div>
+                  <strong>Data Analyst – Graduate</strong>
+                  <div class="company">Insight Labs • Applied on 15 Aug 2025</div>
+                </div>
+                <span class="badge shortlisted">Shortlisted</span>
+                <button class="btn small">View</button>
+              </div>
+              <div class="status-item">
+                <div>
+                  <strong>QA Engineer – Manual & Automation</strong>
+                  <div class="company">BlueOrbit • Applied on 10 Aug 2025</div>
+                </div>
+                <span class="badge rejected">Rejected</span>
+                <button class="btn small">View</button>
+              </div>
+              <div class="status-item">
+                <div>
+                  <strong>Associate Software Engineer</strong>
+                  <div class="company">NovusSoft • Applied on 05 Aug 2025</div>
+                </div>
+                <span class="badge selected">Selected</span>
+                <button class="btn small">Offer</button>
+              </div>
+            </div>
+          </div>
+        </section>
+      </div>
+
+      <!-- Right column: Announcements / Notifications -->
+      <aside class="panel" aria-label="Announcements & Notifications">
+        <h2>Announcements / Notifications</h2>
+        <div class="content" style="display:grid; gap:12px;">
+          <div class="notice">
+            <h3>Placement Drive: Infosys (On‑Campus)</h3>
+            <p>Online test scheduled for 30 Aug 2025. Register on the TPO portal.</p>
+            <div class="meta">Deadline: 28 Aug 2025 • Venue: Main Auditorium</div>
+          </div>
+          <div class="notice">
+            <h3>Resume Clinic</h3>
+            <p>Get your resume reviewed by alumni mentors. Slots open for this week.</p>
+            <div class="meta">Closes: 27 Aug 2025 • Contact: tpo@example.edu</div>
+          </div>
+          <div class="notice">
+            <h3>Company Visit: BlueOrbit</h3>
+            <p>Pre‑placement talk covering product engineering roles and interview tips.</p>
+            <div class="meta">Date: 02 Sep 2025 • Time: 11:00 AM</div>
+          </div>
+        </div>
+      </aside>
+    </div>
+  </div>
+</body>
+</html>

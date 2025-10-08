@@ -1,0 +1,89 @@
+/* Container */
+.login-container {
+  width: 350px;
+  margin: 80px auto;
+  padding: 30px;
+  background: #fff;
+  border-radius: 10px;
+  box-shadow: 0px 4px 10px rgba(0,0,0,0.1);
+  text-align: center;
+  font-family: Arial, sans-serif;
+}
+
+/* Logo */
+.logo img {
+  width: 60px;
+  margin-bottom: 10px;
+}
+.logo h2 {
+  margin: 0;
+  color: #333;
+}
+
+/* Form */
+.login-form {
+  margin-top: 20px;
+  text-align: left;
+}
+
+.form-group {
+  margin-bottom: 15px;
+}
+
+label {
+  display: block;
+  font-size: 14px;
+  margin-bottom: 5px;
+  color: #333;
+}
+
+input {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  font-size: 14px;
+}
+
+/* Password toggle */
+.password-group {
+  position: relative;
+}
+.toggle-password {
+  position: absolute;
+  right: 10px;
+  top: 35px;
+  cursor: pointer;
+  font-size: 14px;
+  color: #666;
+}
+
+/* Login Button */
+.btn-login {
+  width: 100%;
+  padding: 10px;
+  background: #007bff;
+  border: none;
+  border-radius: 6px;
+  color: #fff;
+  font-size: 16px;
+  cursor: pointer;
+}
+.btn-login:hover {
+  background: #0056b3;
+}
+
+/* Extras */
+.extras {
+  margin-top: 15px;
+  text-align: center;
+}
+.extras a {
+  margin: 0 10px;
+  font-size: 14px;
+  color: #007bff;
+  text-decoration: none;
+}
+.extras a:hover {
+  text-decoration: underline;
+}

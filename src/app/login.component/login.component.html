@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="login.component.css">
+
+</head>
+<body>
+    
+    <div class="login-container">
+  <!-- App Logo -->
+  <div class="logo">
+    <img src="assets/logo.png" alt="Placement App Logo">
+    <h2>Placement App</h2>
+  </div>
+
+  <!-- Login Form -->
+  <form class="login-form">
+    <!-- Username / Email -->
+    <div class="form-group">
+      <label for="email">Username / Email</label>
+      <input type="text" id="email" placeholder="Enter your email">
+    </div>
+
+    <!-- Password -->
+    <div class="form-group password-group">
+      <label for="password">Password</label>
+      <input type="password" id="password" placeholder="Enter your password">
+      <span class="toggle-password" onclick="togglePassword()">👁️</span>
+    </div>
+
+    <!-- Login Button -->
+    <button type="submit" class="btn-login">Login</button>
+
+    <!-- Extras -->
+    <div class="extras">
+      <a href="#">Forgot Password?</a>
+      <a href="#">Sign Up</a>
+    </div>
+  </form>
+</div>
+
+<!-- Show/Hide Password Script -->
+<script>
+  function togglePassword() {
+    const input = document.getElementById("password");
+    input.type = input.type === "password" ? "text" : "password";
+  }
+</script>
+
+</body>
+</html>
